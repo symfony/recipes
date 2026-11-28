@@ -49,6 +49,7 @@
         }
     },
     "conflict": {
+        "doctrine/orm": "<3.6",
         "symfony/framework-bundle": "<8.2"
     }
 }
