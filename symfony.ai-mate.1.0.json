@@ -1,0 +1,18 @@
+{
+    "manifests": {
+        "symfony/ai-mate": {
+            "manifest": {
+                "composer-scripts": {
+                    "-r \"is_file('vendor/bin/mate') && passthru(escapeshellarg(PHP_BINARY).' vendor/bin/mate discover --composer --ignore-missing-file');\"": "php-script"
+                },
+                "post-install-output": [
+                    "  <bg=blue;fg=white>Symfony Mate installed! Run the following to get started:</>",
+                    "",
+                    "    <comment>vendor/bin/mate init</>"
+                ]
+            },
+            "files": [],
+            "ref": "8a083b2d8b5593bc1a89d752de145d8cd266f095"
+        }
+    }
+}
