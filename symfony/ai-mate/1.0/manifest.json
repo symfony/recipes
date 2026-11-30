@@ -1,0 +1,6 @@
+{
+    "composer-scripts": {
+        "-r \"is_file('vendor/bin/mate') && passthru(escapeshellarg(PHP_BINARY).' vendor/bin/mate discover --composer --ignore-missing-file');\"": "php-script"
+    },
+    "aliases": ["mate"]
+}
