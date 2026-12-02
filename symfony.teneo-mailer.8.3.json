@@ -1,0 +1,14 @@
+{
+    "manifests": {
+        "symfony/teneo-mailer": {
+            "manifest": {
+                "env": {
+                    "#1": "MAILER_DSN=teneo+smtp://RELAY_ACCOUNT:PASSWORD@default",
+                    "#2": "MAILER_DSN=teneo+https://RELAY_ACCOUNT:PASSWORD@default"
+                }
+            },
+            "files": [],
+            "ref": "550de98e9da77e4a6f02d487961b389d77ffb104"
+        }
+    }
+}
