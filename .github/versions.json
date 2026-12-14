@@ -3069,6 +3069,9 @@
             "6.3",
             "6.4"
         ],
+        "symfony/teneo-mailer": [
+            "8.3"
+        ],
         "symfony/termii-notifier": [
             "6.3",
             "6.4",
