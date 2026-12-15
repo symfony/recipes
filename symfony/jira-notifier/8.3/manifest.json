@@ -1,0 +1,17 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    chatter_transports:",
+            "content": [
+                "        jira: '%env(JIRA_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "Send a message or notification as a new Jira issue.",
+        "JIRA_DSN": "jira://EMAIL:TOKEN@default?cloud_id=CLOUD_ID"
+    }
+}
