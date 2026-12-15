@@ -1,0 +1,16 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    chatter_transports:",
+            "content": [
+                "        jira: '%env(JIRA_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "JIRA_DSN=jira://EMAIL:TOKEN@default?cloud_id=CLOUD_ID"
+    }
+}
