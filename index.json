@@ -303,6 +303,8 @@
         "iqsmsnotifier": "symfony/iqsms-notifier",
         "isendpro-notifier": "symfony/isendpro-notifier",
         "isendpronotifier": "symfony/isendpro-notifier",
+        "jira-notifier": "symfony/jira-notifier",
+        "jiranotifier": "symfony/jira-notifier",
         "joli-notif-notifier": "symfony/joli-notif-notifier",
         "jolinotifnotifier": "symfony/joli-notif-notifier",
         "js-translation": "willdurand/js-translation-bundle",
@@ -4051,6 +4053,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/jira-notifier": [
                 "8.3"
             ],
             "symfony/joli-notif-notifier": [
