@@ -270,6 +270,8 @@
         "gatewayapi-notifier": "symfony/gatewayapi-notifier",
         "gatewayapinotifier": "symfony/gatewayapi-notifier",
         "generator": "symfony/maker-bundle",
+        "github-notifier": "symfony/github-notifier",
+        "githubnotifier": "symfony/github-notifier",
         "gitter-notifier": "symfony/gitter-notifier",
         "gitternotifier": "symfony/gitter-notifier",
         "go-ip-notifier": "symfony/go-ip-notifier",
@@ -3788,6 +3790,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/github-notifier": [
                 "8.3"
             ],
             "symfony/gitter-notifier": [
