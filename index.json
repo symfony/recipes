@@ -280,6 +280,8 @@
         "googlechatnotifier": "symfony/google-chat-notifier",
         "googlecloudkeymanagement": "symfony/google-cloud-key-management",
         "googlemailer": "symfony/google-mailer",
+        "gotify-notifier": "symfony/gotify-notifier",
+        "gotifynotifier": "symfony/gotify-notifier",
         "hashicorp-vault-key-management": "symfony/hashicorp-vault-key-management",
         "hashicorpvaultkeymanagement": "symfony/hashicorp-vault-key-management",
         "html-sanitizer": "symfony/html-sanitizer",
@@ -3853,6 +3855,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/gotify-notifier": [
                 "8.3"
             ],
             "symfony/hashicorp-vault-key-management": [
