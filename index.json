@@ -550,6 +550,7 @@
         "securityguard": "symfony/security-guard",
         "securityhttp": "symfony/security-http",
         "semaphore": "symfony/semaphore",
+        "send-pulse-mailer": "symfony/send-pulse-mailer",
         "sendberry-notifier": "symfony/sendberry-notifier",
         "sendberrynotifier": "symfony/sendberry-notifier",
         "sendgrid-mailer": "symfony/sendgrid-mailer",
@@ -558,6 +559,7 @@
         "sendinblue-notifier": "symfony/sendinblue-notifier",
         "sendinbluemailer": "symfony/sendinblue-mailer",
         "sendinbluenotifier": "symfony/sendinblue-notifier",
+        "sendpulsemailer": "symfony/send-pulse-mailer",
         "serialization": "symfony/serializer-pack",
         "serializer": "symfony/serializer-pack",
         "server": "symfony/web-server-bundle",
@@ -5394,6 +5396,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/send-pulse-mailer": [
                 "8.3"
             ],
             "symfony/sendberry-notifier": [
