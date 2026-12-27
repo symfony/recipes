@@ -1506,6 +1506,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/logger-notifier": [
+            "8.3"
+        ],
         "symfony/lokalise-translation-provider": [
             "5.3",
             "5.4",
@@ -1596,6 +1599,9 @@
             "8.0",
             "8.1",
             "8.2",
+            "8.3"
+        ],
+        "symfony/mailer-notifier": [
             "8.3"
         ],
         "symfony/mailer-send-mailer": [
