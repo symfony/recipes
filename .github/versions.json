@@ -3122,6 +3122,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/trello-notifier": [
+            "8.3"
+        ],
         "symfony/tui": [
             "8.1",
             "8.2",
