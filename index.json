@@ -286,6 +286,8 @@
         "googlemailer": "symfony/google-mailer",
         "gotify-notifier": "symfony/gotify-notifier",
         "gotifynotifier": "symfony/gotify-notifier",
+        "groundmail-mailer": "symfony/groundmail-mailer",
+        "groundmailmailer": "symfony/groundmail-mailer",
         "hashicorp-vault-key-management": "symfony/hashicorp-vault-key-management",
         "hashicorpvaultkeymanagement": "symfony/hashicorp-vault-key-management",
         "html-sanitizer": "symfony/html-sanitizer",
@@ -3874,6 +3876,9 @@
                 "8.3"
             ],
             "symfony/gotify-notifier": [
+                "8.3"
+            ],
+            "symfony/groundmail-mailer": [
                 "8.3"
             ],
             "symfony/hashicorp-vault-key-management": [
