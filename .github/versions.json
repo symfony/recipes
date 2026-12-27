@@ -1035,6 +1035,9 @@
         "symfony/github-notifier": [
             "8.3"
         ],
+        "symfony/gitlab-notifier": [
+            "8.3"
+        ],
         "symfony/gitter-notifier": [
             "5.3",
             "5.4",
