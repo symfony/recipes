@@ -569,6 +569,8 @@
         "sendinbluenotifier": "symfony/sendinblue-notifier",
         "sendly-mailer": "symfony/sendly-mailer",
         "sendlymailer": "symfony/sendly-mailer",
+        "sendora-mailer": "symfony/sendora-mailer",
+        "sendoramailer": "symfony/sendora-mailer",
         "sendpulsemailer": "symfony/send-pulse-mailer",
         "serialization": "symfony/serializer-pack",
         "serializer": "symfony/serializer-pack",
@@ -5484,6 +5486,9 @@
                 "6.4"
             ],
             "symfony/sendly-mailer": [
+                "8.3"
+            ],
+            "symfony/sendora-mailer": [
                 "8.3"
             ],
             "symfony/serializer": [
