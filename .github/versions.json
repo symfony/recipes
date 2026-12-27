@@ -2646,6 +2646,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/send-pulse-mailer": [
+            "8.3"
+        ],
         "symfony/sendberry-notifier": [
             "6.1",
             "6.2",
