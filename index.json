@@ -328,6 +328,8 @@
         "keymanagement": "symfony/key-management",
         "kmip-key-management": "symfony/kmip-key-management",
         "kmipkeymanagement": "symfony/kmip-key-management",
+        "kudosity-notifier": "symfony/kudosity-notifier",
+        "kudositynotifier": "symfony/kudosity-notifier",
         "ldap": "symfony/ldap",
         "light-sms-notifier": "symfony/light-sms-notifier",
         "lightsmsnotifier": "symfony/light-sms-notifier",
@@ -4117,6 +4119,9 @@
             ],
             "symfony/kmip-key-management": [
                 "8.2",
+                "8.3"
+            ],
+            "symfony/kudosity-notifier": [
                 "8.3"
             ],
             "symfony/ldap": [
