@@ -354,6 +354,8 @@
         "locotranslationprovider": "symfony/loco-translation-provider",
         "log": "symfony/monolog-bundle",
         "logger": "symfony/monolog-bundle",
+        "logger-notifier": "symfony/logger-notifier",
+        "loggernotifier": "symfony/logger-notifier",
         "logging": "symfony/monolog-bundle",
         "logs": "symfony/monolog-bundle",
         "lokalise-translation-provider": "symfony/lokalise-translation-provider",
@@ -366,7 +368,9 @@
         "mailchimp-mailer": "symfony/mailchimp-mailer",
         "mailchimpmailer": "symfony/mailchimp-mailer",
         "mailer": "symfony/mailer",
+        "mailer-notifier": "symfony/mailer-notifier",
         "mailer-send-mailer": "symfony/mailer-send-mailer",
+        "mailernotifier": "symfony/mailer-notifier",
         "mailersendmailer": "symfony/mailer-send-mailer",
         "mailgun-mailer": "symfony/mailgun-mailer",
         "mailgunmailer": "symfony/mailgun-mailer",
@@ -4274,6 +4278,9 @@
                 "8.2",
                 "8.3"
             ],
+            "symfony/logger-notifier": [
+                "8.3"
+            ],
             "symfony/lokalise-translation-provider": [
                 "5.3",
                 "5.4",
@@ -4364,6 +4371,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/mailer-notifier": [
                 "8.3"
             ],
             "symfony/mailer-send-mailer": [
