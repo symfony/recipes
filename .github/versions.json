@@ -2722,6 +2722,9 @@
         "symfony/sendly-mailer": [
             "8.3"
         ],
+        "symfony/sendora-mailer": [
+            "8.3"
+        ],
         "symfony/serializer": [
             "3.4",
             "4.0",
