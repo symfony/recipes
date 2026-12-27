@@ -1363,6 +1363,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/kudosity-notifier": [
+            "8.3"
+        ],
         "symfony/ldap": [
             "3.4",
             "4.0",
