@@ -1110,6 +1110,9 @@
         "symfony/gotify-notifier": [
             "8.3"
         ],
+        "symfony/groundmail-mailer": [
+            "8.3"
+        ],
         "symfony/hashicorp-vault-key-management": [
             "8.2",
             "8.3"
