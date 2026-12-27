@@ -272,6 +272,8 @@
         "generator": "symfony/maker-bundle",
         "github-notifier": "symfony/github-notifier",
         "githubnotifier": "symfony/github-notifier",
+        "gitlab-notifier": "symfony/gitlab-notifier",
+        "gitlabnotifier": "symfony/gitlab-notifier",
         "gitter-notifier": "symfony/gitter-notifier",
         "gitternotifier": "symfony/gitter-notifier",
         "go-ip-notifier": "symfony/go-ip-notifier",
@@ -3795,6 +3797,9 @@
                 "8.3"
             ],
             "symfony/github-notifier": [
+                "8.3"
+            ],
+            "symfony/gitlab-notifier": [
                 "8.3"
             ],
             "symfony/gitter-notifier": [
