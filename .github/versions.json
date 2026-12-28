@@ -1694,6 +1694,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/mailway-mailer": [
+            "8.3"
+        ],
         "symfony/mastodon-notifier": [
             "6.3",
             "6.4",
