@@ -1,0 +1,17 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    chatter_transports:",
+            "content": [
+                "        trello: '%env(TRELLO_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "Send a message or notification as a new Trello card.",
+        "TRELLO_DSN": "trello://API_KEY:TOKEN@default"
+    }
+}
