@@ -1,0 +1,17 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    chatter_transports:",
+            "content": [
+                "        gitlab: '%env(GITLAB_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "Send a message or notification as a new GitLab issue.",
+        "GITLAB_DSN": "gitlab://ACCESS_TOKEN@default?project_id=PROJECT_ID"
+    }
+}
