@@ -847,6 +847,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/faraz-sms-notifier": [
+            "8.3"
+        ],
         "symfony/filesystem": [
             "3.4",
             "4.0",
