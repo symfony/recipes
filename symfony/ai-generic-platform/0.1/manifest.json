@@ -3,6 +3,6 @@
         "config/": "%CONFIG_DIR%/"
     },
     "env": {
-        "#1": "GENERIC_BASE_URL=https://api.example.com/v1"
+        "#1": "GENERIC_BASE_URL=https://api.example.com"
     }
 }
