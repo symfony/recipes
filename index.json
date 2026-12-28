@@ -384,6 +384,8 @@
         "mailpacemailer": "symfony/mail-pace-mailer",
         "mailtrap-mailer": "symfony/mailtrap-mailer",
         "mailtrapmailer": "symfony/mailtrap-mailer",
+        "mailway-mailer": "symfony/mailway-mailer",
+        "mailwaymailer": "symfony/mailway-mailer",
         "make": "symfony/maker-bundle",
         "maker": "symfony/maker-bundle",
         "maker-bundle": "symfony/maker-bundle",
@@ -4464,6 +4466,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/mailway-mailer": [
                 "8.3"
             ],
             "symfony/mastodon-notifier": [
