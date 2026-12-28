@@ -251,6 +251,8 @@
         "fake-sms-notifier": "symfony/fake-sms-notifier",
         "fakechatnotifier": "symfony/fake-chat-notifier",
         "fakesmsnotifier": "symfony/fake-sms-notifier",
+        "faraz-sms-notifier": "symfony/faraz-sms-notifier",
+        "farazsmsnotifier": "symfony/faraz-sms-notifier",
         "filesystem": "symfony/filesystem",
         "finder": "symfony/finder",
         "firebase-notifier": "symfony/firebase-notifier",
@@ -3619,6 +3621,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/faraz-sms-notifier": [
                 "8.3"
             ],
             "symfony/filesystem": [
