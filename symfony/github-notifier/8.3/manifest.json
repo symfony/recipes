@@ -1,0 +1,19 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    chatter_transports:",
+            "content": [
+                "        github: '%env(GITHUB_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "Send a message or notification as a new GitHub issue.",
+        "#2": "GITHUB_DSN=github://ACCESS_TOKEN@default?repository=OWNER/NAME&api_version=API_VERSION",
+        "#3": "Send a message or notification as a new GitHub discussion.",
+        "#4": "GITHUB_DSN=github+discussion://ACCESS_TOKEN@default?repository_id=REPOSITORY_ID&category_id=CATEGORY_ID"
+    }
+}
