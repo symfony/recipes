@@ -279,6 +279,7 @@
         "gitter-notifier": "symfony/gitter-notifier",
         "gitternotifier": "symfony/gitter-notifier",
         "go-ip-notifier": "symfony/go-ip-notifier",
+        "go-sms-notifier": "symfony/go-sms-notifier",
         "goipnotifier": "symfony/go-ip-notifier",
         "google-chat-notifier": "symfony/google-chat-notifier",
         "google-cloud-key-management": "symfony/google-cloud-key-management",
@@ -286,6 +287,7 @@
         "googlechatnotifier": "symfony/google-chat-notifier",
         "googlecloudkeymanagement": "symfony/google-cloud-key-management",
         "googlemailer": "symfony/google-mailer",
+        "gosmsnotifier": "symfony/go-sms-notifier",
         "gotify-notifier": "symfony/gotify-notifier",
         "gotifynotifier": "symfony/gotify-notifier",
         "groundmail-mailer": "symfony/groundmail-mailer",
@@ -3838,6 +3840,9 @@
                 "8.0",
                 "8.1",
                 "8.2",
+                "8.3"
+            ],
+            "symfony/go-sms-notifier": [
                 "8.3"
             ],
             "symfony/google-chat-notifier": [
