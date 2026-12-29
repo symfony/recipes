@@ -1064,6 +1064,9 @@
             "8.2",
             "8.3"
         ],
+        "symfony/go-sms-notifier": [
+            "8.3"
+        ],
         "symfony/google-chat-notifier": [
             "5.2",
             "5.3",
