@@ -3,5 +3,5 @@ services:
         autowire: true
         autoconfigure: true
 
-    Symfony\AI\Agent\Bridge\SerpApi\SerpAPi:
+    Symfony\AI\Agent\Bridge\SerpApi\SerpApi:
         $apiKey: '%env(SERP_API_API_KEY)%'
