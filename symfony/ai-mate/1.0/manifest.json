@@ -1,0 +1,8 @@
+{
+    "composer-scripts": {
+        "-r \"is_file('vendor/symfony/ai-mate/bin/mate.php') && require 'vendor/symfony/ai-mate/bin/mate.php';\" -- discover --composer --ignore-missing-file": "php-script"
+    },
+    "aliases": [
+        "mate"
+    ]
+}
