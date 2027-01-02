@@ -1,0 +1,24 @@
+{
+    "add-lines": [
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "target": "        texter_transports:",
+            "content": [
+                "            gotify: '%env(GOTIFY_DSN)%'"
+            ]
+        },
+        {
+            "file": "config/packages/notifier.yaml",
+            "position": "after_target",
+            "warn_if_missing": true,
+            "target": "    texter_transports:",
+            "content": [
+                "        gotify: '%env(GOTIFY_DSN)%'"
+            ]
+        }
+    ],
+    "env": {
+        "#1": "GOTIFY_DSN=gotify://TOKEN@HOST"
+    }
+}
